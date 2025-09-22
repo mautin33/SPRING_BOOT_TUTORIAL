@@ -1,0 +1,4 @@
+mvn -N io.takari:maven:wrapper //if
+./mvnw package
+java -jar target/name.jar
+
